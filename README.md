@@ -70,3 +70,9 @@ The suite exercises local routing, failure handling, persistence, budgets, valid
 ## Deployment
 
 Start with the loopback binding shown above. For remote clients, use your own HTTPS reverse proxy and access controls. Model snapshots and runtime settings belong to the operator.
+
+## Hosting and database options
+
+The proxy can run independently of Zo on a Python host. Provide your own OpenRouter API key and client authentication token. Its queue, ranking and trace stores use local SQLite files, so the host needs persistent writable storage.
+
+For a hosting platform with ephemeral filesystems, arrange persistent storage or provision a hosted database and adapt the SQLite storage implementations in proxy_queue.py, model_ranker.py and trace_recorder.py. Connecting a hosted database requires changes to these adapters and their transaction handling.
