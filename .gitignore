@@ -1,0 +1,17 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+.env.*
+!.env.example
+*.db
+*.duckdb
+*.sqlite*
+*.wal
+*.token
+.zo_token
+state/
+runs/
+vault/
+data/*
+!data/sessions.example.json

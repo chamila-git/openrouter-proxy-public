@@ -1,0 +1,97 @@
+{
+  "_catalog_updated": "2026-10-30",
+  "_catalog_source": "Tools/OpenRouterProxy/free-models-catalog.json",
+  "_catalog_model_count": 2,
+  "nemotron-ultra-free": {
+    "openrouter_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "image_support": false,
+    "fallbacks": [],
+    "notes": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE).",
+    "context_length": 1000000,
+    "tiers": [
+      "general",
+      "reasoning",
+      "summarising",
+      "classification",
+      "long-context"
+    ]
+  },
+  "poolside-laguna-s-2-1-free": {
+    "openrouter_id": "poolside/laguna-s-2.1:free",
+    "image_support": false,
+    "fallbacks": [],
+    "notes": "Laguna S 2.1 is the latest coding agent model from [Poolside](<https://poolside.ai/>).",
+    "context_length": 262144,
+    "tiers": [
+      "general",
+      "reasoning",
+      "summarising",
+      "classification",
+      "long-context"
+    ]
+  },
+  "reasoning-free": {
+    "openrouter_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "image_support": false,
+    "fallbacks": [
+      "poolside-laguna-s-2-1-free"
+    ],
+    "notes": "Tier alias: reasoning-capable free models from the catalog. Base order is curated, then completed from the catalog snapshot; live dispatch order is re-ranked by observed reliability."
+  },
+  "summarising-free": {
+    "openrouter_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "image_support": false,
+    "fallbacks": [
+      "poolside-laguna-s-2-1-free"
+    ],
+    "notes": "Tier alias: summarisation-capable free models from the catalog. Base order is curated, then completed from the catalog snapshot; live dispatch order is re-ranked by observed reliability."
+  },
+  "classification-free": {
+    "openrouter_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "image_support": false,
+    "fallbacks": [
+      "poolside-laguna-s-2-1-free"
+    ],
+    "notes": "Tier alias: classification-capable free models from the catalog. Base order is curated for fast structured-output tasks, then completed from the catalog snapshot."
+  },
+  "long-context-free": {
+    "openrouter_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "image_support": false,
+    "fallbacks": [
+      "poolside-laguna-s-2-1-free"
+    ],
+    "notes": "Tier alias: long-context free models from the catalog. Base order prefers broad context coverage, then fills from the catalog snapshot."
+  },
+  "general-free": {
+    "openrouter_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "image_support": false,
+    "fallbacks": [
+      "poolside-laguna-s-2-1-free"
+    ],
+    "notes": "Tier alias: general-capability free models from the catalog. Use when task type is not specialised and maximum availability matters."
+  },
+  "chat-free": {
+    "openrouter_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "image_support": false,
+    "fallbacks": [
+      "poolside-laguna-s-2-1-free"
+    ],
+    "notes": "Chat alias: wide fallback chain for interactive chat via the proxy. Use as the BYOK model id in Zo AI settings. Live dispatch order is re-ranked by observed reliability."
+  },
+  "nemotron-free": {
+    "openrouter_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "image_support": false,
+    "fallbacks": [
+      "poolside-laguna-s-2-1-free"
+    ],
+    "notes": "Compatibility alias routed through verified classification models; previous upstream unavailable or failed verification."
+  },
+  "summariser-free": {
+    "openrouter_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "image_support": false,
+    "fallbacks": [
+      "poolside-laguna-s-2-1-free"
+    ],
+    "notes": "Compatibility alias routed through verified classification models; previous upstream unavailable or failed verification."
+  }
+}
